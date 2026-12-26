@@ -16,3 +16,8 @@ coverage/
 *.log
 .DS_Store
 Thumbs.db
+
+DEMO-SCRIPT.md
+dub_demo.py
+*.mp4
+*.webm
